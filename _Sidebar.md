@@ -2,10 +2,10 @@
 
 - [Home](https://github.com/hackthedev/dcts-shipping/wiki)
 - [Plugin System](Plugin-System)
-  - [Plugin Structure](#plugin-structure)
-  - [Server Side Code Example](#server-side-entry-point)
-  - [Socket.io Event Code Example](#custom-socket-events)
-  - [Client Side Code Example](#client-side-entry-point)
+  - [Plugin Structure](Plugin-System#plugin-structure)
+  - [Server Side Code Example](Plugin-System#server-side-entry-point)
+  - [Socket.io Event Code Example](Plugin-System#custom-socket-events)
+  - [Client Side Code Example](Plugin-System#client-side-entry-point)
 <!--
 - [Project Structure](Project-Structure)
   - [Directory Layout](Project-Structure#directory-layout)

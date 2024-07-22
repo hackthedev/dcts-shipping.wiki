@@ -16,12 +16,14 @@ The plugin system was created to allow for better customization and more freedom
 Plugins are stored in the in the `/plugins` directory which can be found in the root of the software where the `index.mjs` is located at. The folder structure of a plugin is like the following:
 
 ```
-\---You-Plugin-Name
+\---Your-Plugin-Name
     +---functions
     +---sockets
     +---web 
 ```
 > Please note: These folders have to exist! The folders can be empty but they have to be present!
+
+> Once you put everthing in the /plugins folder, everything inside the Your-Plugin-Name/web folder will be copied to the /public/plugins/Your-Plugin-Name folder
 
 
 A complete example plugin would look like this (more to it later):
